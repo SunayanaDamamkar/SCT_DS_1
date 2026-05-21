@@ -1,3 +1,9 @@
+## SCT_DS_1
+## Task
+This project was assigned as part of my internship.
+## Objective
+The goal of this task is to create a bar chart or histogram to visualize the distribution of a categorical or continuous variable, such as the distribution of ages or genders in a population.
+I have choosen to visualize the Student marks distribution and Favorite programming language of students.
 # Student Data Visualization
 
 This project contains a simple Python script to visualize:
